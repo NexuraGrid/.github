@@ -1,6 +1,6 @@
 # NexuraGrid
 
-A software development business based in Medellín, Colombia. We build software, automation and
+A custom software development business based in Medellín, Colombia. We build software, automation and
 infrastructure for companies that need reliable tools to run their operations, and we publish the
 developer tools we build along the way.
 
@@ -10,9 +10,9 @@ developer tools we build along the way.
 
 | | |
 |---|---|
-| 💻 **Software development** | Web applications, internal systems, APIs and integrations, built for each business |
-| 🤖 **Automation** | WhatsApp bots for customer service and sales, and [n8n](https://n8n.io) workflows that connect the tools a team already uses |
-| 🖥️ **Infrastructure** | Server setup and administration, containers, deployments, backups and service monitoring |
+| 💻 **Custom software development** | Software built to measure for each business: web applications, desktop and command-line tools, internal systems, APIs and integrations with the services a company already uses |
+| 🤖 **Automation** | Whatever saves a team repetitive work: CI/CD pipelines with GitHub Actions, scripts and code-based automations, scheduled jobs, data syncs between systems, WhatsApp bots for customer service and sales, and [n8n](https://n8n.io) workflows |
+| 🖥️ **Infrastructure** | Server setup and administration, containers, deployments, configuration as code, backups and service monitoring |
 
 ✅ **Verified by Meta.** NexuraGrid's business portfolio passed Meta's business verification in
 November 2026.
