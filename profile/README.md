@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/NexuraGrid/.github/main/profile/assets/banner.webp" alt="NexuraGrid: ngmux, nxgterm and nxgans" width="100%">
+  <img src="https://raw.githubusercontent.com/NexuraGrid/.github/main/profile/assets/banner-v2.webp" alt="NexuraGrid: ngmux, nxgterm and nxgans" width="100%">
 </p>
 
 # NexuraGrid
