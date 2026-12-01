@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/NexuraGrid/.github/main/profile/assets/banner.webp" alt="NexuraGrid: ngmux, nxgterm and nxgans" width="100%">
+</p>
+
 # NexuraGrid
 
 A custom software development business based in Medellín, Colombia. We build software, automation and
