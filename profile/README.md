@@ -1,10 +1,24 @@
 # NexuraGrid
 
-Software development, automation and infrastructure from Medellín, Colombia.
-We build developer tools that run the same on Linux, macOS and Windows, and the
-infrastructure our own projects run on.
+A software development business based in Medellín, Colombia. We build software, automation and
+infrastructure for companies that need reliable tools to run their operations, and we publish the
+developer tools we build along the way.
 
 🌐 [nexuragrid.com](https://nexuragrid.com) · 📚 [Documentation](https://nexuragridocs.nexuragrid.com)
+
+## What we do
+
+| | |
+|---|---|
+| 💻 **Software development** | Web applications, internal systems, APIs and integrations, built for each business |
+| 🤖 **Automation** | WhatsApp bots for customer service and sales, and [n8n](https://n8n.io) workflows that connect the tools a team already uses |
+| 🖥️ **Infrastructure** | Server setup and administration, containers, deployments, backups and service monitoring |
+
+✅ **Verified by Meta.** NexuraGrid's business portfolio passed Meta's business verification in
+November 2026.
+
+**Next step:** becoming a **Meta Tech Provider**, so we can build and run WhatsApp Business Platform
+solutions for our clients directly.
 
 ## Open source
 
