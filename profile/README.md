@@ -32,7 +32,7 @@ solutions for our clients directly.
 | [**ngmux**](https://github.com/NexuraGrid/ng_mux) | Terminal multiplexer: sessions, windows and panes that keep running after you detach; works on Windows too | Go |
 | [**CodeNXG**](https://github.com/NexuraGrid/codenxg) | Code editor | Tauri, React, TypeScript |
 | [**dotfilesnxg**](https://github.com/NexuraGrid/dotfilesnxg) | One command sets up a machine with our tools and configuration on Linux, WSL and Windows | chezmoi, Lua |
-| [**nxgans**](https://nexuragridocs.nexuragrid.com/docs/nxgans/) | Declarative server configuration over SSH, inspired by Ansible: describe the state in YAML, see what differs, fix only that. Linux and Windows hosts, secrets with age, and applies that finish on the host even if your connection drops. *Source code coming soon* | Go |
+| [**nxgans**](https://github.com/NexuraGrid/nxgans) | Declarative server configuration over SSH, inspired by Ansible: describe the state in YAML, see what differs, fix only that. Linux and Windows hosts, secrets with age, and applies that finish on the host even if your connection drops. [Documentation](https://nexuragridocs.nexuragrid.com/docs/nxgans/) | Go |
 
 Each project installs with one command (`curl ... | sh` or `irm ... | iex`); see its README. nxgans has its own
 [install guide](https://nexuragridocs.nexuragrid.com/docs/nxgans/install/).
