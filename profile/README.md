@@ -14,8 +14,10 @@ infrastructure our own projects run on.
 | [**ngmux**](https://github.com/NexuraGrid/ng_mux) | Terminal multiplexer: sessions, windows and panes that keep running after you detach; works on Windows too | Go |
 | [**CodeNXG**](https://github.com/NexuraGrid/codenxg) | Code editor | Tauri, React, TypeScript |
 | [**dotfilesnxg**](https://github.com/NexuraGrid/dotfilesnxg) | One command sets up a machine with our tools and configuration on Linux, WSL and Windows | chezmoi, Lua |
+| [**nxgans**](https://nxgans.nexuragrid.com) | Declarative server configuration over SSH, inspired by Ansible: describe the state in YAML, see what differs, fix only that. Linux and Windows hosts, secrets with age, and applies that finish on the host even if your connection drops. *Source code coming soon* | Go |
 
-Each project installs with one command (`curl ... | sh` or `irm ... | iex`); see its README.
+Each project installs with one command (`curl ... | sh` or `irm ... | iex`); see its README. nxgans installs
+from [nxgans.nexuragrid.com](https://nxgans.nexuragrid.com).
 
 ## How we work
 
